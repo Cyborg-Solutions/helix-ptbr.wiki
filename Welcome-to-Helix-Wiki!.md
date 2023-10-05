@@ -1,5 +1,3 @@
-# Welcome to Helix Wiki!
-
 ## What is Helix?
 
 Helix est un système de gestion de patients, à destination des cabinets médicaux ou paramédicaux.
